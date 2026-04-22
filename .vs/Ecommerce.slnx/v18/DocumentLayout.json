@@ -1,0 +1,229 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\C#\\.net\\Ecommerce\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|Ecommerce\\Ecommerce.csproj|d:\\c#\\.net\\ecommerce\\ecommerce\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|Ecommerce\\Ecommerce.csproj|solutionrelative:ecommerce\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|Ecommerce\\Ecommerce.csproj|d:\\c#\\.net\\ecommerce\\ecommerce\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|Ecommerce\\Ecommerce.csproj|solutionrelative:ecommerce\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|Ecommerce\\Ecommerce.csproj|d:\\c#\\.net\\ecommerce\\ecommerce\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|Ecommerce\\Ecommerce.csproj|solutionrelative:ecommerce\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|Ecommerce\\Ecommerce.csproj|d:\\c#\\.net\\ecommerce\\ecommerce\\data\\ecommercedatacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|Ecommerce\\Ecommerce.csproj|solutionrelative:ecommerce\\data\\ecommercedatacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|Ecommerce\\Ecommerce.csproj|d:\\c#\\.net\\ecommerce\\ecommerce\\service\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|Ecommerce\\Ecommerce.csproj|solutionrelative:ecommerce\\service\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|Ecommerce\\Ecommerce.csproj|d:\\c#\\.net\\ecommerce\\ecommerce\\service\\mapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|Ecommerce\\Ecommerce.csproj|solutionrelative:ecommerce\\service\\mapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|Ecommerce\\Ecommerce.csproj|d:\\c#\\.net\\ecommerce\\ecommerce\\dtos\\userdtos\\registerationrequestdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|Ecommerce\\Ecommerce.csproj|solutionrelative:ecommerce\\dtos\\userdtos\\registerationrequestdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|Ecommerce\\Ecommerce.csproj|d:\\c#\\.net\\ecommerce\\ecommerce\\dtos\\userdtos\\readuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|Ecommerce\\Ecommerce.csproj|solutionrelative:ecommerce\\dtos\\userdtos\\readuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|Ecommerce\\Ecommerce.csproj|d:\\c#\\.net\\ecommerce\\ecommerce\\controllers\\rolecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|Ecommerce\\Ecommerce.csproj|solutionrelative:ecommerce\\controllers\\rolecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|Ecommerce\\Ecommerce.csproj|d:\\c#\\.net\\ecommerce\\ecommerce\\model\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|Ecommerce\\Ecommerce.csproj|solutionrelative:ecommerce\\model\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|Ecommerce\\Ecommerce.csproj|d:\\c#\\.net\\ecommerce\\ecommerce\\model\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|Ecommerce\\Ecommerce.csproj|solutionrelative:ecommerce\\model\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|Ecommerce\\Ecommerce.csproj|d:\\c#\\.net\\ecommerce\\ecommerce\\model\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|Ecommerce\\Ecommerce.csproj|solutionrelative:ecommerce\\model\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|Ecommerce\\Ecommerce.csproj|d:\\c#\\.net\\ecommerce\\ecommerce\\migrations\\20260228153357_userrole-manytomanyrelationship.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2DE9198-E1FC-43F8-262A-6F69B819A4BD}|Ecommerce\\Ecommerce.csproj|solutionrelative:ecommerce\\migrations\\20260228153357_userrole-manytomanyrelationship.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\C#\\.net\\Ecommerce\\Ecommerce\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Ecommerce\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\C#\\.net\\Ecommerce\\Ecommerce\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Ecommerce\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAwwDsAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T18:20:07.688Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "jwtService.cs",
+              "DocumentMoniker": "D:\\C#\\.net\\Ecommerce\\Ecommerce\\Service\\jwtService.cs",
+              "RelativeDocumentMoniker": "Ecommerce\\Service\\jwtService.cs",
+              "ToolTip": "D:\\C#\\.net\\Ecommerce\\Ecommerce\\Service\\jwtService.cs",
+              "RelativeToolTip": "Ecommerce\\Service\\jwtService.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwCUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T15:08:19.875Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Mapping.cs",
+              "DocumentMoniker": "D:\\C#\\.net\\Ecommerce\\Ecommerce\\Service\\Mapping.cs",
+              "RelativeDocumentMoniker": "Ecommerce\\Service\\Mapping.cs",
+              "ToolTip": "D:\\C#\\.net\\Ecommerce\\Ecommerce\\Service\\Mapping.cs",
+              "RelativeToolTip": "Ecommerce\\Service\\Mapping.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T15:41:12.473Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\C#\\.net\\Ecommerce\\Ecommerce\\appsettings.json",
+              "RelativeDocumentMoniker": "Ecommerce\\appsettings.json",
+              "ToolTip": "D:\\C#\\.net\\Ecommerce\\Ecommerce\\appsettings.json",
+              "RelativeToolTip": "Ecommerce\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-08T13:17:18.369Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EcommerceDataContext.cs",
+              "DocumentMoniker": "D:\\C#\\.net\\Ecommerce\\Ecommerce\\Data\\EcommerceDataContext.cs",
+              "RelativeDocumentMoniker": "Ecommerce\\Data\\EcommerceDataContext.cs",
+              "ToolTip": "D:\\C#\\.net\\Ecommerce\\Ecommerce\\Data\\EcommerceDataContext.cs",
+              "RelativeToolTip": "Ecommerce\\Data\\EcommerceDataContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T15:03:36.124Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\C#\\.net\\Ecommerce\\Ecommerce\\Program.cs",
+              "RelativeDocumentMoniker": "Ecommerce\\Program.cs",
+              "ToolTip": "D:\\C#\\.net\\Ecommerce\\Ecommerce\\Program.cs",
+              "RelativeToolTip": "Ecommerce\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABMAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T14:06:56.151Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RegisterationRequestDTOs.cs",
+              "DocumentMoniker": "D:\\C#\\.net\\Ecommerce\\Ecommerce\\DTOs\\UserDTOs\\RegisterationRequestDTOs.cs",
+              "RelativeDocumentMoniker": "Ecommerce\\DTOs\\UserDTOs\\RegisterationRequestDTOs.cs",
+              "ToolTip": "D:\\C#\\.net\\Ecommerce\\Ecommerce\\DTOs\\UserDTOs\\RegisterationRequestDTOs.cs",
+              "RelativeToolTip": "Ecommerce\\DTOs\\UserDTOs\\RegisterationRequestDTOs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T18:01:44.243Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ReadUserDTO.cs",
+              "DocumentMoniker": "D:\\C#\\.net\\Ecommerce\\Ecommerce\\DTOs\\UserDTOs\\ReadUserDTO.cs",
+              "RelativeDocumentMoniker": "Ecommerce\\DTOs\\UserDTOs\\ReadUserDTO.cs",
+              "ToolTip": "D:\\C#\\.net\\Ecommerce\\Ecommerce\\DTOs\\UserDTOs\\ReadUserDTO.cs",
+              "RelativeToolTip": "Ecommerce\\DTOs\\UserDTOs\\ReadUserDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T11:58:12.291Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RoleController.cs",
+              "DocumentMoniker": "D:\\C#\\.net\\Ecommerce\\Ecommerce\\Controllers\\RoleController.cs",
+              "RelativeDocumentMoniker": "Ecommerce\\Controllers\\RoleController.cs",
+              "ToolTip": "D:\\C#\\.net\\Ecommerce\\Ecommerce\\Controllers\\RoleController.cs",
+              "RelativeToolTip": "Ecommerce\\Controllers\\RoleController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T12:52:42.45Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UserRole.cs",
+              "DocumentMoniker": "D:\\C#\\.net\\Ecommerce\\Ecommerce\\Model\\UserRole.cs",
+              "RelativeDocumentMoniker": "Ecommerce\\Model\\UserRole.cs",
+              "ToolTip": "D:\\C#\\.net\\Ecommerce\\Ecommerce\\Model\\UserRole.cs",
+              "RelativeToolTip": "Ecommerce\\Model\\UserRole.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T10:52:22.351Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\C#\\.net\\Ecommerce\\Ecommerce\\Model\\User.cs",
+              "RelativeDocumentMoniker": "Ecommerce\\Model\\User.cs",
+              "ToolTip": "D:\\C#\\.net\\Ecommerce\\Ecommerce\\Model\\User.cs",
+              "RelativeToolTip": "Ecommerce\\Model\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T10:58:40.279Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Role.cs",
+              "DocumentMoniker": "D:\\C#\\.net\\Ecommerce\\Ecommerce\\Model\\Role.cs",
+              "RelativeDocumentMoniker": "Ecommerce\\Model\\Role.cs",
+              "ToolTip": "D:\\C#\\.net\\Ecommerce\\Ecommerce\\Model\\Role.cs",
+              "RelativeToolTip": "Ecommerce\\Model\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T10:56:17.005Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "20260228153357_userRole-manyTomanyRelationShip.cs",
+              "DocumentMoniker": "D:\\C#\\.net\\Ecommerce\\Ecommerce\\Migrations\\20260228153357_userRole-manyTomanyRelationShip.cs",
+              "RelativeDocumentMoniker": "Ecommerce\\Migrations\\20260228153357_userRole-manyTomanyRelationShip.cs",
+              "ToolTip": "D:\\C#\\.net\\Ecommerce\\Ecommerce\\Migrations\\20260228153357_userRole-manyTomanyRelationShip.cs",
+              "RelativeToolTip": "Ecommerce\\Migrations\\20260228153357_userRole-manyTomanyRelationShip.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T15:33:58.846Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
